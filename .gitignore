@@ -1,0 +1,14 @@
+# Security
+.env
+__pycache__/
+*.pyc
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Output files (optional, if you don't want to track generated resumes)
+final_resume.html
+final_resume.pdf
+final_resume.md
